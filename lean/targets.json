@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "8909da70402262e54f1a37338d0d6a59da9962bb03e26cd33e81abae4533b05c",
-      "source": {
-        "revision": "70c047f1dde1d33bfa8d063b1272925961bdf42c",
-        "path": "README.md",
-        "sha256": "75048ef44bb59b5e307085362ff030aa0157ade66fb162a1c5843ab9e1005d56",
-        "authors": [
-          "Clark Kimberling"
-        ],
-        "locator": "Clark Kimberling, OEIS A383244, revision twenty one, lines five and six, generation rule and infinitude conjecture.",
-        "prior_credit": "Clark Kimberling proposed the conjecture in May 2025. Robert Israel corrected an early comparison with the companion sequence and supplied the extended table. Michel Marcus gave a second finite calculation. The interpretation in terms of distinct prime values agrees with chmillera-hub in Open Math Agents and the Formal Conjectures authors."
-      },
       "reading": {
         "en": {
           "statement": "Let $p_k$ be the $k$th prime, starting with $p_1=2$. For every $k\\ge1$ put\n$$v_k=p_k p_{k+1}(p_{k+1}-p_k)+1.$$\n\nAre there infinitely many distinct primes among the values $v_k$ for $k\\ge1$?",
@@ -35,7 +23,43 @@
           "title": "比两相邻素数及其差的乘积大一的素数是否有无穷多个？",
           "value": "两个素数既是乘积中的因子，也决定了间隔。猜想问这样得到的素数能否组成无穷集，现有数表只能检验有限范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Restricting k to positive integers excludes the truncated predecessor at zero. Every consecutive prime pair occurs. The set counts each prime value once, even if it has several representations.",
+        "correspondence": {
+          "conclusion": "The set of distinct prime values produced by adding one to the indicated product is infinite.",
+          "correspondence": "The two zero based indices are the positive source index minus one and the index itself. Thus the gap in the natural numbers is the ordinary positive difference. Addition applies to the complete product. Restricting k to positive integers excludes the truncated predecessor at zero. Every consecutive prime pair occurs. The set counts each prime value once, even if it has several representations.",
+          "definitions": "The primes are in increasing order with indices starting at one. Each output is one more than the product of the two consecutive primes and their positive gap.",
+          "hypotheses": "Use all positive indices. The gap varies with the index. There is no assumption on the frequency of prime outputs.",
+          "reviewer": "site-review-XavS8z7DWz9ez7lOJtRAlcQYTWFVy_kx-SR-MBA08Vg",
+          "scope": "Restricting k to positive integers excludes the truncated predecessor at zero. Every consecutive prime pair occurs. The set counts each prime value once, even if it has several representations.",
+          "source_statement": "Let $p_k$ be the $k$th prime, starting with $p_1=2$. For every $k\\ge1$ put\n$$v_k=p_k p_{k+1}(p_{k+1}-p_k)+1.$$\n\nAre there infinitely many distinct primes among the values $v_k$ for $k\\ge1$?"
+        },
+        "dependencies": "Enumeration of the primes, natural arithmetic, primality, sets and infinitude.",
+        "domains": "The primes are in increasing order with indices starting at one. Each output is one more than the product of the two consecutive primes and their positive gap.",
+        "evidence": {
+          "audit_sha256": "6d1a2fba499d964e3c141967c687674c28a7276d61b01186d4f43ab44144e4ce",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c30bdaf5022b8deb62cac67f7e218b2b954b805bc525a645abfa1bc9067618fb"
+        },
+        "nonvacuity": "The pairs two and three, three and five, and five and seven give seven, thirty one, and seventy one.",
+        "preparer": "site-publication-70c047f1dde1d33bfa8d063b1272925961bdf42c",
+        "reviewer": "site-review-XavS8z7DWz9ez7lOJtRAlcQYTWFVy_kx-SR-MBA08Vg",
+        "source_sha256": "75048ef44bb59b5e307085362ff030aa0157ade66fb162a1c5843ab9e1005d56",
+        "target_digest": "8909da70402262e54f1a37338d0d6a59da9962bb03e26cd33e81abae4533b05c"
+      },
+      "source": {
+        "authors": [
+          "Clark Kimberling"
+        ],
+        "locator": "Clark Kimberling, OEIS A383244, revision twenty one, lines five and six, generation rule and infinitude conjecture.",
+        "path": "README.md",
+        "prior_credit": "Clark Kimberling proposed the conjecture in May 2025. Robert Israel corrected an early comparison with the companion sequence and supplied the extended table. Michel Marcus gave a second finite calculation. The interpretation in terms of distinct prime values agrees with chmillera-hub in Open Math Agents and the Formal Conjectures authors.",
+        "revision": "70c047f1dde1d33bfa8d063b1272925961bdf42c",
+        "sha256": "75048ef44bb59b5e307085362ff030aa0157ade66fb162a1c5843ab9e1005d56"
+      },
+      "state": "ready",
+      "target_digest": "8909da70402262e54f1a37338d0d6a59da9962bb03e26cd33e81abae4533b05c"
     }
   }
 }
