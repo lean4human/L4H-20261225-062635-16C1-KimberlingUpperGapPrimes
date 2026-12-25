@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "firstprime",
+      "conclusion": "The first prime in the expression is therefore exactly the kth prime in the enumeration beginning at one.",
+      "definitions": "The bound k is positive; the left factor uses the zero-based prime index k minus one. At k equal to one this is index zero and gives prime two.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "nextprime",
+      "conclusion": "In the first eligible pair it is the prime three, and in general it is the prime immediately succeeding the first factor.",
+      "definitions": "The next prime uses zero-based index k, one greater than the index used for the preceding prime when k is positive.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "difference",
+      "conclusion": "The sign agrees with the source, and the difference for the initial pair is one.",
+      "definitions": "The enumeration is strictly increasing, so the natural subtraction of the first prime from the succeeding prime computes the ordinary positive gap.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "expression",
+      "conclusion": "For the initial pair the product before adding one is six, and the resulting value is seven.",
+      "definitions": "The two consecutive primes and their positive difference are multiplied before one is added. No other offset or product order changes the value.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "prime",
+      "conclusion": "The target keeps only prime values, so composite results can never witness the claimed infinitude.",
+      "definitions": "The predicate Nat.Prime applies to the generated natural number itself, after the product and addition have both been evaluated.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "domain",
+      "conclusion": "The two shifts between positive index k and zero-based index j are inverse on their allowed domains. I checked the equality of the generated prime sets in Lean.",
+      "definitions": "The existence clause ranges over all natural indices of at least one, retaining exactly the complete source sequence of consecutive pairs.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is excluded. At index one the successive primes are two and three, with positive gap one and value seven.",
+      "clause": "distinct",
+      "conclusion": "It expresses the conjecture about infinitely many distinct prime values. If infinitely many indices qualify, they also yield infinitely many values because the output is at least the product of the consecutive primes and tends to infinity along the indices.",
+      "definitions": "The outer Set.Infinite is applied to the set of prime values that arise from at least one eligible index. Repeated generating indices or values do not increase the size of the set.",
+      "dependencies": "Mathlib supplies the increasing enumeration of natural primes. The prescribed finite expression itself needs only natural multiplication, addition and subtraction.",
+      "hypotheses": "The enumerated primes are successive, and the explicit positivity condition puts the index in the one-based domain of the source.",
+      "nonvacuity": "The independent exact computation verifies that index one yields seven, index two yields thirty-one and index three yields seventy-one. These show valid prime outputs.",
+      "quantifiers": "The scope ranges over every possible positive generating index. A prime belongs to the set when at least one such index yields it.",
+      "scope_and_credit": "This clause comes from the fifth or sixth line of the frozen OEIS entry. Its originating conjecture is attributed to Clark Kimberling, with later computations attributed separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c30bdaf5022b8deb62cac67f7e218b2b954b805bc525a645abfa1bc9067618fb",
+  "repository": "lean4human/L4H-20261225-062635-16C1-KimberlingUpperGapPrimes",
+  "reviewer_operation": "site-review-XavS8z7DWz9ez7lOJtRAlcQYTWFVy_kx-SR-MBA08Vg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers both fixed source lines in the sole new target. It checks successive indices, both prime factors, the positive gap, the plus sign, the primality filter, the positive index domain and infinitude of the resulting distinct prime values.",
+  "source_digest": "75048ef44bb59b5e307085362ff030aa0157ade66fb162a1c5843ab9e1005d56",
+  "target_id": "proposition"
+}
